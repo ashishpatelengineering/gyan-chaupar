@@ -11,7 +11,7 @@ Works in the browser. No app or account needed.
 - Choose 1 to 4 players, or play against the computer.
 - Tap the cowries to throw. You move as many squares as there are cowries facing mouth up (0 to 7).
 - Ladders take you up, snakes bring you down.
-- The goal is **वैकुंठ** (square 68). The game ends only when someone reaches it.
+- The goal is Vaikuntha (square 68). The game ends only when someone reaches it.
 - A throw that would take you past square 72 does not move you.
 
 ## Buttons
